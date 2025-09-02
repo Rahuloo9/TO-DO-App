@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aqua;
+}
+.container{
+    border: none;
+    border-radius: 15px;
+    background-color: yellow;
+    height: 50vh;
+    width: 30vw;
+}
+.header{
+    text-align: center;
+    padding: 10px;
+    font-size: 1.7em;
+    font-weight: 900;
+    border-bottom: 1px solid white; 
+    margin-top: 20px;
+}
+
+#inputText{
+    padding: 7px;
+    border-radius: 5px;
+}
+
+.addTask{
+    display: flex;
+    justify-content: space-evenly;
+}
+.input{
+    padding: 7px;
+    border-radius: 5px;
+}
+button{
+    background-color: aliceblue;
+    color: rgb(11,11,11);
+    padding: 4px;
+    border-radius: 5px;
+
+}
